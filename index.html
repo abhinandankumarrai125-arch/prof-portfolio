@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abhinandan Kumar Rai — Full-Stack Developer</title>
+  <meta name="description" content="Portfolio of Abhinandan Kumar Rai — B.Tech CSE student and full-stack developer building ShareBite, Career Quest, and more with React, Django, and TypeScript." />
+
+  <!-- SEO -->
+  <meta property="og:title" content="Abhinandan Kumar Rai — Full-Stack Developer" />
+  <meta property="og:description" content="B.Tech CSE student and full-stack developer. Projects, skills, and contact." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0e1116" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Title bar -->
+  <header class="titlebar" role="banner">
+    <div class="titlebar__left">
+      <span class="dot dot--red" aria-hidden="true"></span>
+      <span class="dot dot--yellow" aria-hidden="true"></span>
+      <span class="dot dot--green" aria-hidden="true"></span>
+      <span class="titlebar__filename">abhinandan-rai — portfolio</span>
+    </div>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="tabbar" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- Tab bar / nav -->
+  <nav class="tabbar" id="tabbar" aria-label="Section navigation">
+    <a href="#about" class="tab" data-tab="about">
+      <span class="tab__icon" aria-hidden="true">JS</span>about.js
+    </a>
+    <a href="#projects" class="tab" data-tab="projects">
+      <span class="tab__icon" aria-hidden="true">JS</span>projects.js
+    </a>
+    <a href="#skills" class="tab" data-tab="skills">
+      <span class="tab__icon" aria-hidden="true">{ }</span>skills.json
+    </a>
+    <a href="#contact" class="tab" data-tab="contact">
+      <span class="tab__icon" aria-hidden="true">MD</span>contact.md
+    </a>
+  </nav>
+
+  <main id="editor">
+
+    <!-- HERO -->
+    <section class="pane pane--hero" id="hero" aria-label="Introduction">
+      <div class="terminal">
+        <div class="terminal__bar">
+          <span class="dot dot--red" aria-hidden="true"></span>
+          <span class="dot dot--yellow" aria-hidden="true"></span>
+          <span class="dot dot--green" aria-hidden="true"></span>
+          <span class="terminal__title">zsh — abhinandan@heritage</span>
+        </div>
+        <div class="terminal__body" id="terminalBody">
+          <p class="line"><span class="prompt">$</span> whoami</p>
+          <p class="line line--out">abhinandan-kumar-rai</p>
+          <p class="line"><span class="prompt">$</span> cat role.txt</p>
+          <p class="line line--out">Full-Stack Developer · B.Tech CSE, Class of 2027</p>
+          <p class="line"><span class="prompt">$</span> ./intro.sh<span class="cursor" aria-hidden="true">&nbsp;</span></p>
+          <p class="line line--out line--typed" id="typedLine"></p>
+        </div>
+      </div>
+      <div class="hero__meta">
+        <p class="eyebrow">Tinsukia, Assam · Heritage Institute of Technology, Kolkata</p>
+        <div class="hero__ctas">
+          <a href="#projects" class="btn btn--primary">View projects</a>
+          <a href="#contact" class="btn btn--ghost">Get in touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="pane" id="about" aria-labelledby="about-heading">
+      <div class="pane__filebar"><span>about.js</span></div>
+      <div class="pane__content">
+        <p class="code-comment">// who i am</p>
+        <h2 id="about-heading" class="section-heading">About</h2>
+        <p class="prose">
+          I'm a Computer Science undergrad at <strong>Heritage Institute of Technology, Kolkata</strong> (2023–2027),
+          currently holding a CGPA of <strong>7.29</strong>. I like building full-stack products that solve a real,
+          specific problem rather than tech demos — role-based platforms with proper auth, sensible data models,
+          and interfaces people actually want to use.
+        </p>
+        <p class="prose">
+          Outside of coursework, I spend time on data structures &amp; algorithms, cloud infrastructure, and
+          community service through my college's National Service Scheme unit.
+        </p>
+
+        <div class="stat-grid">
+          <div class="stat-card">
+            <span class="stat-card__key">const</span> problemsSolved <span class="stat-card__eq">=</span>
+            <span class="stat-card__value">100+</span>
+            <p class="stat-card__label">DSA problems on GeeksforGeeks</p>
+          </div>
+          <div class="stat-card">
+            <span class="stat-card__key">const</span> hackHeritageRank <span class="stat-card__eq">=</span>
+            <span class="stat-card__value">20 / 200</span>
+            <p class="stat-card__label">Top 10% at HackHeritage 3.0, health-tech track</p>
+          </div>
+          <div class="stat-card">
+            <span class="stat-card__key">const</span> cloudProgram <span class="stat-card__eq">=</span>
+            <span class="stat-card__value">GCA 2025</span>
+            <p class="stat-card__label">Google Cloud Arcade Facilitator, completed</p>
+          </div>
+          <div class="stat-card">
+            <span class="stat-card__key">const</span> volunteering <span class="stat-card__eq">=</span>
+            <span class="stat-card__value">NSS</span>
+            <p class="stat-card__label">Active member since March 2023</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="pane" id="projects" aria-labelledby="projects-heading">
+      <div class="pane__filebar"><span>projects.js</span></div>
+      <div class="pane__content">
+        <p class="code-comment">// things i've built</p>
+        <h2 id="projects-heading" class="section-heading">Projects</h2>
+
+        <article class="project-card">
+          <div class="project-card__header">
+            <h3 class="project-card__title">ShareBite</h3>
+            <span class="project-card__date">Aug 2025</span>
+          </div>
+          <p class="import-line">
+            import { React, TypeScript, Django, PostgreSQL } from <span class="string">"sharebite/stack"</span>;
+          </p>
+          <p class="prose">
+            A full-stack food-waste management platform connecting Food Providers, NGOs/Volunteers, and
+            Individuals. Built with a Django REST Framework backend and a React + TypeScript frontend, styled
+            with Tailwind CSS.
+          </p>
+          <ul class="bullet-list">
+            <li>Role-based access control for four user types, secured with JWT authentication</li>
+            <li>Dashboard analytics and a notification system to surface activity automatically</li>
+            <li>A learning-focused herbs encyclopedia covering therapeutic and natural health uses</li>
+            <li>SQLite for local development, PostgreSQL in production, for a scalable data layer</li>
+          </ul>
+          <div class="project-card__tags">
+            <span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Django</span>
+            <span class="tag">PostgreSQL</span><span class="tag">REST API</span><span class="tag">Vite</span>
+          </div>
+          <div class="project-card__links">
+            <a href="#" class="link-placeholder" data-placeholder="Add your GitHub repo link">Source →</a>
+            <a href="#" class="link-placeholder" data-placeholder="Add your live demo link">Live demo →</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card__header">
+            <h3 class="project-card__title">Career Quest</h3>
+            <span class="project-card__date">Apr 2025</span>
+          </div>
+          <p class="import-line">
+            import { React, TypeScript, NodeJS, SQL } from <span class="string">"career-quest/stack"</span>;
+          </p>
+          <p class="prose">
+            A career-guidance platform that recommends paths based on a user's skills and interests, with a
+            clean, responsive interface and structured data storage designed to support future AI-driven
+            recommendations.
+          </p>
+          <ul class="bullet-list">
+            <li>Dynamic recommendations powered by curated career datasets</li>
+            <li>Responsive UI built with React and Tailwind CSS</li>
+            <li>SQL-based structured data storage</li>
+            <li>Modular components, built with future AI enhancements in mind</li>
+          </ul>
+          <div class="project-card__tags">
+            <span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Node.js</span>
+            <span class="tag">SQL</span><span class="tag">Tailwind CSS</span>
+          </div>
+          <div class="project-card__links">
+            <a href="#" class="link-placeholder" data-placeholder="Add your GitHub repo link">Source →</a>
+            <a href="#" class="link-placeholder" data-placeholder="Add your live demo link">Live demo →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="pane" id="skills" aria-labelledby="skills-heading">
+      <div class="pane__filebar"><span>skills.json</span></div>
+      <div class="pane__content">
+        <p class="code-comment">// what i work with</p>
+        <h2 id="skills-heading" class="section-heading">Skills</h2>
+
+        <pre class="json-block" aria-hidden="true">{
+  <span class="json-key">"languages"</span>: [<span class="json-str">"C"</span>, <span class="json-str">"Java"</span>, <span class="json-str">"Python"</span>, <span class="json-str">"JavaScript"</span>],
+  <span class="json-key">"frameworks"</span>: [<span class="json-str">"React"</span>, <span class="json-str">"Node.js"</span>, <span class="json-str">"Django REST"</span>, <span class="json-str">"Tailwind CSS"</span>],
+  <span class="json-key">"databases"</span>: [<span class="json-str">"MySQL"</span>, <span class="json-str">"PostgreSQL"</span>, <span class="json-str">"Oracle"</span>, <span class="json-str">"SQLite"</span>],
+  <span class="json-key">"tools"</span>: [<span class="json-str">"Git"</span>, <span class="json-str">"GitHub"</span>, <span class="json-str">"Linux"</span>, <span class="json-str">"VS Code"</span>, <span class="json-str">"IntelliJ IDEA"</span>, <span class="json-str">"PyCharm"</span>],
+  <span class="json-key">"coursework"</span>: [<span class="json-str">"DSA"</span>, <span class="json-str">"OS"</span>, <span class="json-str">"Computer Networks"</span>, <span class="json-str">"DBMS"</span>, <span class="json-str">"AI"</span>, <span class="json-str">"OOP"</span>]
+}</pre>
+
+        <p class="sr-only" id="skillsPlain">
+          Languages: C, Java, Python, JavaScript. Frameworks: React, Node.js, Django REST, Tailwind CSS.
+          Databases: MySQL, PostgreSQL, Oracle, SQLite. Tools: Git, GitHub, Linux, VS Code, IntelliJ IDEA, PyCharm.
+          Coursework: Data Structures and Algorithms, Operating Systems, Computer Networks, Database Management
+          Systems, Artificial Intelligence, Object-Oriented Programming.
+        </p>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="pane" id="contact" aria-labelledby="contact-heading">
+      <div class="pane__filebar"><span>contact.md</span></div>
+      <div class="pane__content">
+        <p class="code-comment"># let's talk</p>
+        <h2 id="contact-heading" class="section-heading">Contact</h2>
+        <p class="prose">
+          Open to internships, freelance work, and collaborations. The fastest way to reach me is email.
+        </p>
+
+        <div class="contact-terminal">
+          <p class="line">
+            <span class="prompt">$</span> open mail —to
+            <a href="mailto:raiabhinandan908@gmail.com" class="contact-link">raiabhinandan908@gmail.com</a>
+          </p>
+          <p class="line">
+            <span class="prompt">$</span> open
+            <a href="#" class="contact-link link-placeholder" data-placeholder="Add your LinkedIn URL">linkedin.com/in/your-profile</a>
+          </p>
+          <p class="line">
+            <span class="prompt">$</span> open
+            <a href="#" class="contact-link link-placeholder" data-placeholder="Add your GitHub URL">github.com/your-username</a>
+          </p>
+          <p class="line">
+            <span class="prompt">$</span> location —show
+            <span class="line--out-inline">Tinsukia, Assam, India</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>Built by Abhinandan Kumar Rai · <span id="year"></span></p>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
